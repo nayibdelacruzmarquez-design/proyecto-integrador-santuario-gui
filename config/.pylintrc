@@ -1,0 +1,20 @@
+[MASTER]
+# Lista de paquetes que están compilados en C/C++ y necesitan un trato especial
+# para que el linter no lance falsos positivos de "no-member".
+extension-pkg-whitelist=PySide6
+
+[MESSAGES CONTROL]
+# Deshabilitar reglas que son demasiado verbosas para el desarrollo ágil de GUIs
+# C0114: Falta docstring en el módulo
+# C0115: Falta docstring en la clase
+# C0116: Falta docstring en la función/método
+# R0903: Demasiados pocos métodos públicos en una clase
+disable=C0114,C0115,C0116,R0903
+
+[FORMAT]
+# Ajustamos el límite de caracteres por línea a 88 para que encaje perfecto con Black
+max-line-length=88
+
+[BASIC]
+# Permitir nombres de variables cortos muy comunes en interfaces gráficas
+good-names=i,j,k,ex,Run,app,db,v,h

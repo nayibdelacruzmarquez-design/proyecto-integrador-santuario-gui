@@ -1,0 +1,16 @@
+# Entornos virtuales
+.venv/
+venv_gui/
+venv/
+ENV/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración del IDE que sea local
+.idea/
+.vscode/shelves/
+.vscode/workspace.xml
